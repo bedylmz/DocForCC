@@ -19,6 +19,9 @@
   <td><a href="jupyter_notebooks/CLIP4IDC/clip4cc.ipynb">clip4CC<br>(provided by Berkay Ates)</a></td>
   <td><a href="jupyter_notebooks/CLIP4IDC/coco_format.ipynb">Coco Format<br>(provided by Berkay Ates)</a></td>
   <td><a href="jupyter_notebooks/CLIP4IDC/edge_find.ipynb">Edge Find<br>(provided by Berkay Ates)</a></td>
+</tr>
+<tr>
+<td><h1><h1></td>
   <td><a href="jupyter_notebooks/CLIP4IDC/retrieval.ipynb">Retrieval<br>(provided by Berkay Ates)</a></td>
   <td><a href="jupyter_notebooks/CLIP4IDC/tokenizer_test.ipynb">Tokenizer Test<br>(provided by Berkay Ates)</a></td>
 </tr>
